@@ -13,8 +13,8 @@ Media contact: Williams Compass · hello@williamscompass.com · williamscompass.
 
 Williams Community Compass is built for people who need help fast: on a cracked phone, with low battery and patchy data, often in a second language. It has no ads, needs no account, and asks for nothing personal.
 
-> "Truth over completeness. Field Compass never invents an address, phone number or opening time. If something is not known, it says so."
-> — Field Compass design principles
+> "Truth over completeness. Williams Community Compass never invents an address, phone number or opening time. If something is not known, it says so."
+> — Williams Compass design principles
 
 ## The problem
 
