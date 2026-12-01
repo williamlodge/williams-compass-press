@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Williams Community Compass Launch</title>
+<meta name="description" content="Press release: Williams Community Compass, a free bilingual Colorado help guide, launches with 5,990 resources.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Nunito:wght@700;800;900&display=swap">
+<style>
+/* Layout: a news-release sheet. Slim masthead, a headline block with the live app beside the lead, then one reading column. */
+:root{
+  --bg:oklch(0.976 0.025 91); --paper:oklch(0.993 0.012 91); --ink:oklch(0.29 0.052 158); --ink-soft:oklch(0.45 0.045 156);
+  --line:oklch(0.86 0.04 133); --sage:oklch(0.94 0.035 128); --apricot:oklch(0.84 0.12 75); --apricot-soft:oklch(0.95 0.05 82);
+  --band:oklch(0.29 0.052 158); --band-ink:oklch(0.97 0.02 91); --needle:oklch(0.72 0.14 66);
+  --display:"Nunito",ui-rounded,system-ui,sans-serif; --text:"Atkinson Hyperlegible",system-ui,sans-serif; --mono:ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:oklch(0.2 0.03 158); --paper:oklch(0.24 0.035 158); --ink:oklch(0.94 0.02 120); --ink-soft:oklch(0.8 0.03 130);
+  --line:oklch(0.36 0.04 150); --sage:oklch(0.3 0.045 150); --apricot:oklch(0.8 0.12 75); --apricot-soft:oklch(0.3 0.05 75);
+  --band:oklch(0.16 0.035 158); --band-ink:oklch(0.95 0.02 91); --needle:oklch(0.8 0.13 70); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:oklch(0.2 0.03 158); --paper:oklch(0.24 0.035 158); --ink:oklch(0.94 0.02 120); --ink-soft:oklch(0.8 0.03 130);
+  --line:oklch(0.36 0.04 150); --sage:oklch(0.3 0.045 150); --apricot:oklch(0.8 0.12 75); --apricot-soft:oklch(0.3 0.05 75);
+  --band:oklch(0.16 0.035 158); --band-ink:oklch(0.95 0.02 91); --needle:oklch(0.8 0.13 70); color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 var(--text)}
+a{color:inherit;text-decoration-color:var(--needle);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--needle);outline-offset:2px;border-radius:4px}
+.wrap{max-width:74rem;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.mast{background:var(--band);color:var(--band-ink)}
+.mast .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;padding-block:.9rem}
+.brand{display:flex;gap:.6rem;align-items:center;font:900 1.05rem/1 var(--display)}
+.brand svg{width:1.6rem;height:1.6rem;color:var(--needle)}
+.mast small{font:800 .74rem/1.3 var(--display);letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.top{padding-block:2.6rem 1rem;display:grid;grid-template-columns:minmax(0,1fr) 17rem;gap:3rem;align-items:start}
+.release{display:inline-block;font:900 .78rem/1 var(--display);letter-spacing:.16em;text-transform:uppercase;background:var(--apricot);color:oklch(0.29 0.052 158);padding:.45rem .7rem;border-radius:8px}
+.dateline-meta{font-size:.9rem;color:var(--ink-soft);margin:.9rem 0 0}
+h1{font:900 clamp(2rem,4.6vw,3.35rem)/1.06 var(--display);margin:1.1rem 0 1rem;text-wrap:balance;letter-spacing:-.01em}
+.deck{font:700 clamp(1.1rem,1.8vw,1.3rem)/1.45 var(--display);color:var(--ink-soft);margin:0 0 1.6rem;max-width:58ch;text-wrap:pretty}
+.lead p{max-width:66ch}
+.lead p:first-child::first-line{font-weight:700}
+.hero-phone{position:sticky;top:1.5rem;margin:0}
+.hero-phone img{display:block;width:100%;height:auto;aspect-ratio:390/760;object-fit:cover;object-position:top;border-radius:26px;border:7px solid var(--band);box-shadow:0 22px 44px oklch(0.29 0.052 158/.22);max-width:100%}
+.hero-phone figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.6rem;text-align:center}
+main.wrap{padding-block:1rem 4rem}
+.col{max-width:46rem}
+.sec{padding-top:2.2rem;margin-top:2.2rem;border-top:1px solid var(--line)}
+h2{font:900 clamp(1.4rem,2.4vw,1.85rem)/1.2 var(--display);margin:0 0 .9rem;text-wrap:balance}
+.secno{display:none}
+h3{font:800 1.2rem/1.3 var(--display);margin:1.6rem 0 .5rem;text-wrap:balance}
+p,li{max-width:68ch}
+ul,ol{padding-left:1.25rem;margin:.4rem 0 1rem}
+li{margin:.4rem 0}
+li>p{margin:.3rem 0 .6rem}
+li::marker{color:var(--needle)}
+code{font:.82em var(--mono);background:var(--sage);padding:.08rem .35rem;border-radius:6px;overflow-wrap:anywhere}
+blockquote{margin:1.6rem 0;padding:0 0 0 1.3rem;border-left:4px solid var(--apricot)}
+blockquote p{font:800 clamp(1.15rem,2vw,1.4rem)/1.4 var(--display);margin:0 0 .5rem;text-wrap:pretty}
+blockquote cite{font-style:normal;font-size:.92rem;color:var(--ink-soft)}
+.table-wrap{overflow-x:auto;margin:.8rem 0 1.2rem;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+table{border-collapse:collapse;width:100%;font-size:.92rem;line-height:1.45}
+thead{display:none}
+td{padding:.6rem .85rem;border-top:1px solid var(--line);vertical-align:top}
+tr:first-child td{border-top:0}
+td:first-child{font:800 .82rem/1.4 var(--display);letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);width:9.5rem}
+.shots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.9rem;margin:1rem 0 .5rem}
+.shots figure{margin:0}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:390/640;object-fit:cover;object-position:top;border-radius:14px;border:4px solid var(--band);max-width:100%}
+.shots figcaption{font-size:.78rem;line-height:1.3;color:var(--ink-soft);margin-top:.4rem}
+.es{background:var(--apricot-soft);border:0;border-radius:20px;padding:1.6rem 1.6rem .6rem;margin-top:2.5rem}
+.endmark{text-align:center;font:900 1.2rem/1 var(--display);letter-spacing:.4em;color:var(--ink-soft);margin:2.5rem auto 0}
+@media (max-width:860px){.top{grid-template-columns:1fr;gap:1.5rem}.hero-phone{position:static;max-width:15rem}.shots{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:480px){body{font-size:17px}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}td:first-child{width:7rem}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5l2.6 8.5L12 20.5 9.4 12z" fill="currentColor"/></svg>Williams Compass</div>
+  <small>News release</small>
+</div></header>
+<div class="wrap top">
+  <div>
+    <span class="release">For immediate release</span>
+    <p class="dateline-meta">December 1, 2026 · Media contact: Williams Compass · hello@williamscompass.com · williamscompass.com</p>
+    <h1>Free for all of Colorado: Williams Community Compass puts 5,990 places to get help on any phone, in English and Spanish</h1>
+    <p class="deck">A free, ad-free guide to food, shelter, showers, health care, benefits and your rights. Kayla, its automated guide, answers in plain words, and nobody needs an account.</p>
+    <div class="lead"><p><strong>DENVER, Colo., December 1, 2026.</strong> Williams Compass today launched <strong>Williams Community Compass</strong>, a free, bilingual guide that helps people across Colorado find food, shelter, showers and laundry, health care, benefits, ID help, legal help, jobs and everyday community life from any phone. The app is live at <strong>williamscompass.com</strong>. Behind it is a public database of <strong>5,990 Colorado resources</strong>, <strong>674</strong> of them verified. Every listing shows where its information came from and when it was last checked.</p>
+<p>Williams Community Compass is built for people who need help fast: on a cracked phone, with low battery and patchy data, often in a second language. It has no ads, needs no account, and asks for nothing personal.</p>
+<blockquote><p>"Truth over completeness. Field Compass never invents an address, phone number or opening time. If something is not known, it says so."</p><cite>— Field Compass design principles</cite></blockquote></div>
+  </div>
+  <figure class="hero-phone"><img src="screens/home.png" alt="The Williams Community Compass home screen with Ask Kayla" width="390" height="1600"><figcaption>Live at williamscompass.com · December 1, 2026</figcaption></figure>
+</div>
+<main class="wrap"><div class="col">
+<section class="sec" id="the-problem" aria-labelledby="h-the-problem">
+<h2 id="h-the-problem">The problem</h2>
+<p>When you are on the street, finding help is its own full-time job. The information is scattered, out of date, or buried behind phone trees, and people are trying to find it on a cracked phone with 10 percent battery. Williams Community Compass puts it in one place that tells you, honestly and quickly, where to go next.</p>
+</section>
+<section class="sec" id="what-it-does" aria-labelledby="h-what-it-does">
+<h2 id="h-what-it-does">What it does</h2>
+<ul><li><strong>Ask Kayla.</strong> Type or speak a question in English or Spanish, like "Where can I eat today?" Kayla, an automated guide, shows real places nearby with Call, Directions and Save. She clearly says she is automated, and no account is needed.</li><li><strong>Browse 10 kinds of help:</strong> Food, Shelter, Showers &amp; laundry, Housing &amp; benefits, Health, Transportation, ID &amp; documents, Legal help, Family support and Work &amp; jobs. Results come live from the Colorado resource database, with verified listings first.</li><li><strong>Know before you go.</strong> Each listing shows the address, posted hours, cost, entry rules, documents to bring, accessibility, phone and website. When something isn't known, the app says so. It never makes it up.</li><li><strong>Rights &amp; Safety.</strong> Nine plain-language guides in English and Spanish, each reviewed against official sources on November 30, 2026:<ul><li>report a crime or an anonymous tip</li><li>report police or sheriff misconduct</li><li>local rules and homelessness</li><li>discrimination and accessibility</li><li>unfair business practices</li><li>price gouging</li><li>getting legal help</li><li>CPR and first aid</li><li>fire safety</li></ul><p>Each guide covers who to contact, what to gather, deadlines, and what happens next. It also has a private planner that never leaves the phone.</p></li><li><strong>Emergency &amp; Urgent Help.</strong> 911, 988 (call or text) and 211, each one tap away and kept apart from everything else.</li><li><strong>Quick help.</strong> Shortcuts for a Medicaid ride to a medical appointment, replacing a lost EBT card, finding a hot meal, and harm reduction services. The app never asks for a PIN, card number or member ID.</li><li><strong>Build a plan.</strong> Describe a goal in your own words and get simple steps. Download the plan as a file that opens with no internet, print it, or add it to your calendar.</li><li><strong>Explore your community.</strong> Rec centers and pools, libraries, schools and community colleges, community centers, events, and parks and trails.</li><li><strong>Works offline.</strong> Add it to your home screen. Saved places and plans stay on the phone.</li></ul>
+</section>
+<section class="sec" id="honest-by-design" aria-labelledby="h-honest-by-design">
+<h2 id="h-honest-by-design">Honest by design</h2>
+<p>Williams Community Compass follows a few rules that most directories don't:</p>
+<ul><li><strong>Posted hours never mean "open now."</strong> Every card says to call and confirm. A verified listing never promises a bed, a seat or a meal.</li><li><strong>Every listing shows its source and the date it was checked</strong>, and verified listings look different from unverified ones.</li><li><strong>No ads, ever.</strong> People come here looking for help, not to be sold to.</li><li><strong>No account, no tracking of personal details.</strong> Plans, saved places and drafts stay on the device. Nothing sensitive is collected.</li></ul>
+</section>
+<section class="sec" id="the-database-one-source-of-truth-for-colorado-help" aria-labelledby="h-the-database-one-source-of-truth-for-colorado-help">
+<h2 id="h-the-database-one-source-of-truth-for-colorado-help">The database: one source of truth for Colorado help</h2>
+<p>Every answer in the app comes from the <strong>Field Compass database</strong>. It is a 43-table relational database that stores each place as connected records:</p>
+<ul><li><strong>Organizations, locations, services and service hours,</strong> including weekly windows, last-entry cutoffs, holiday exceptions and time zones.</li><li><strong>Verification evidence and verification events,</strong> recording what was checked, against which source, and when.</li><li><strong>Publication history and an audit log,</strong> so every public change can be traced.</li><li><strong>Transit stops, weather and alert caches, guides, plans and shared plan links,</strong> plus provider claims and public issue reports.</li></ul>
+<p><strong>How listings get in.</strong> AI research agents (Kimi) gathered thousands of Colorado listings from public sources: city open data, nonprofit and agency websites, and public directories. Each listing names where it came from, and every new listing is held for staff review before it can go public. The intake pipeline includes:</p>
+<ul><li><strong>Website discovery.</strong> A polite fetcher reads nonprofit and city websites, respecting robots.txt and waiting two seconds between requests. It turns each site's own published facts into an unverified draft listing.</li><li><strong>Public data imports.</strong> For example, Colorado Department of Public Health and Environment and CU Denver Assistive Technology Partners data on senior meals, aging and disability offices, independent living and veterans offices, plus City and County of Denver open data.</li><li><strong>Nonprofit lead lists</strong> from the IRS Exempt Organizations file, filtered to human-service organizations, so staff can pick new sites to add.</li><li><strong>Re-confirmation.</strong> Listings are being re-confirmed one by one against each organization's own website. When the phone number or address matches, the source page is saved as evidence.</li><li><strong>Transit and mobility data:</strong> RTD bus and rail stops and schedules, and Denver bike lanes and trails.</li></ul>
+<p><strong>What the public sees.</strong> Only reviewed, approved records reach the public, through the app and the open API. Drafts, internal notes, verification notes, personal submissions and reviewer identities never leave the database. As of December 1, 2026 it holds <strong>5,990 public listings in 20 categories, 674 of them verified.</strong></p>
+</section>
+<section class="sec" id="the-panel-project-hub-where-listings-are-checked" aria-labelledby="h-the-panel-project-hub-where-listings-are-checked">
+<h2 id="h-the-panel-project-hub-where-listings-are-checked">The panel: Project Hub, where listings are checked</h2>
+<p>Behind the public app is <strong>Project Hub</strong>, a private staff panel where every listing is reviewed, corrected and approved. It is currently offline; its code and data are preserved. Access is limited to signed-in staff with <strong>admin, editor or reviewer</strong> roles, and every action is written to the audit log.</p>
+<ul><li><strong>Overview and search</strong> across every record in the system.</li><li><strong>Resource editor</strong> for every field: address and county, hours, cost, eligibility, required documents, accessibility, appointments, audience and categories, plus archiving with a reason.</li><li><strong>Imports:</strong> inspect a file, preview exactly what will change, take a backup, then commit. Each row's matches and evidence can be inspected before anything is published, and records can be exported.</li><li><strong>Review queues</strong> for new listings, corrections from the public, issue reports and verification.</li><li><strong>Provider claims:</strong> service providers can claim and update their own listings, and every change goes to staff review.</li><li><strong>Sources:</strong> a profile for every data source, with owner, terms and freshness.</li><li><strong>Categories:</strong> create, merge, reorder and archive categories without breaking existing links.</li><li><strong>Guides</strong> with full revision history, <strong>training programs</strong>, <strong>files</strong> linked to resources, sources and tasks, plus <strong>tasks, notes and links</strong> for running the project.</li><li><strong>Users and roles,</strong> and a <strong>read-only database browser</strong> for checking records.</li><li><strong>AI-assisted proposals</strong> (built, not yet switched on): an AI can compare a source page with a listing and suggest field-by-field changes, citing the exact evidence. It cannot publish anything. A human reviewer must approve every change through the normal workflow.</li></ul>
+</section>
+<section class="sec" id="open-data-for-anyone-helping-people" aria-labelledby="h-open-data-for-anyone-helping-people">
+<h2 id="h-open-data-for-anyone-helping-people">Open data for anyone helping people</h2>
+<p>The resource database behind the app is open to anyone through a free, read-only <strong>public API</strong> at <code>api.williamscompass.com/api/public/v1</code>. No key is needed. Outreach teams, libraries, developers and researchers can search resources by category, city and county, see verification dates and sources.</p>
+</section>
+<section class="sec" id="availability" aria-labelledby="h-availability">
+<h2 id="h-availability">Availability</h2>
+<ul><li><strong>Free, now,</strong> at <strong>williamscompass.com</strong>, also at homelessdenver.com. homelesscolorado.com redirects to williamscompass.com.</li><li><strong>On a phone:</strong> open the site and choose <strong>Add to Home Screen</strong>. An Android app for Google Play is in preparation.</li><li><strong>Coverage:</strong> statewide listings, deepest in the Denver metro (1,551 listings) and Boulder.</li><li><strong>Languages:</strong> English and Spanish throughout.</li></ul>
+</section>
+<section class="sec" id="what-s-next" aria-labelledby="h-what-s-next">
+<h2 id="h-what-s-next">What's next</h2>
+<ul><li>Verifying more listings, starting with food, the most-searched category.</li><li>Live bus and rail arrivals, nearby scooters, weather alerts and severe-weather shelter notices inside the new app. These ran in the earlier Field Compass directory and are being rebuilt into the new app.</li><li>An Android app on Google Play.</li><li>Partnerships with outreach teams, libraries, shelters and service providers to keep listings accurate.</li></ul>
+</section>
+<section class="sec" id="how-to-help" aria-labelledby="h-how-to-help">
+<h2 id="h-how-to-help">How to help</h2>
+<ul><li><strong>Service providers:</strong> look up your listing at williamscompass.com and send corrections to hello@williamscompass.com.</li><li><strong>Outreach workers, case managers and librarians:</strong> share williamscompass.com and tell us what's missing.</li><li><strong>Press and partners:</strong> hello@williamscompass.com.</li></ul>
+</section>
+<section class="sec" id="fact-sheet" aria-labelledby="h-fact-sheet">
+<h2 id="h-fact-sheet">Fact sheet</h2>
+<div class="table-wrap"><table><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>Product</td><td>Williams Community Compass</td></tr><tr><td>Publisher</td><td>Williams Compass, Denver, Colorado</td></tr><tr><td>Launched</td><td>December 1, 2026 (Field Compass beta earlier in 2026)</td></tr><tr><td>Cost</td><td>Free. No ads. No account required</td></tr><tr><td>Resources</td><td>5,990 public Colorado listings · 674 verified · Denver 1,551 · Boulder 97 (Dec 1, 2026)</td></tr><tr><td>Largest categories</td><td>Food &amp; meals 1,398 · Mental health 1,264 · Health 1,071 · Benefits 460 · Recreation 381 · Housing &amp; shelter 338</td></tr><tr><td>Guides</td><td>9 Rights &amp; Safety guides, source-reviewed November 30, 2026</td></tr><tr><td>Languages</td><td>English, Spanish</td></tr><tr><td>Platforms</td><td>Any modern phone or computer browser; installable to the home screen; works offline for saved items. Android app in preparation</td></tr><tr><td>Database</td><td>Field Compass relational database (MariaDB/MySQL), 43 tables: services, locations, hours, verification evidence and events, publication history, audit log</td></tr><tr><td>Staff panel</td><td>Project Hub (currently offline): review queues, resource editor, imports with preview and backup, sources, categories, guides, roles (admin, editor, reviewer)</td></tr><tr><td>Public API</td><td><code>api.williamscompass.com/api/public/v1</code>: resources, categories, activations; free, no key</td></tr><tr><td>Web</td><td>williamscompass.com</td></tr></tbody></table></div>
+</section>
+<section class="sec" id="about-williams-compass" aria-labelledby="h-about-williams-compass">
+<h2 id="h-about-williams-compass">About Williams Compass</h2>
+<p>Williams Compass turns lived experience into practical help, public understanding and meaningful change. Based in Denver, it builds free, ad-free tools for people navigating homelessness and poverty in Colorado, starting with Williams Community Compass and the Field Compass resource directory. Learn more at williamscompass.com.</p>
+</section>
+<section class="sec" id="media-assets" aria-labelledby="h-media-assets">
+<h2 id="h-media-assets">Media assets</h2>
+<ul><li>Screenshots of the live app: Home with Ask Kayla, Browse Food (live listings), the police misconduct guide, Emergency &amp; Urgent Help, Build a plan, and Explore your community.</li><li>The compass logo mark and Kayla illustrations, available on request.</li><li>Live demo: williamscompass.com. Ask "Where can I eat today?"</li></ul>
+</section>
+<section class="sec" id="notes-for-editors" aria-labelledby="h-notes-for-editors">
+<h2 id="h-notes-for-editors">Notes for editors</h2>
+<ul><li>Kayla is an automated, rule-based guide that answers from the app's own database and published guides. She is not a person, a lawyer or a caseworker. The app's Rights &amp; Safety content is general information, not legal advice.</li><li>"Verified" means a listing's details were confirmed against official or provider sources on the date shown. It does not mean a place is open or has space today.</li><li>Live transit, scooter, weather and shelter-activation features are labeled sample data in the app until they are connected.</li></ul>
+</section>
+<section class="sec" aria-labelledby="h-screens"><h2 id="h-screens">Screens from the live app</h2><div class="shots"><figure><img src="screens/home.png" alt="Ask Kayla on the home screen, screenshot of the live app" loading="lazy" width="390" height="1600"><figcaption>Ask Kayla on the home screen</figcaption></figure><figure><img src="screens/browse-food.png" alt="Live food listings in Denver, screenshot of the live app" loading="lazy" width="390" height="1600"><figcaption>Live food listings in Denver</figcaption></figure><figure><img src="screens/rights-misconduct.png" alt="Police misconduct guide, screenshot of the live app" loading="lazy" width="390" height="1600"><figcaption>Police misconduct guide</figcaption></figure><figure><img src="screens/urgent.png" alt="Emergency &amp; Urgent Help, screenshot of the live app" loading="lazy" width="390" height="1600"><figcaption>Emergency &amp; Urgent Help</figcaption></figure><figure><img src="screens/plan.png" alt="Build a plan, screenshot of the live app" loading="lazy" width="390" height="1600"><figcaption>Build a plan</figcaption></figure><figure><img src="screens/explore.png" alt="Explore your community, screenshot of the live app" loading="lazy" width="390" height="1600"><figcaption>Explore your community</figcaption></figure></div></section><section class="sec es" lang="es" id="comunicado-de-prensa-espa-ol" aria-labelledby="h-comunicado-de-prensa-espa-ol">
+<h2 id="h-comunicado-de-prensa-espa-ol">Comunicado de prensa (Español)</h2>
+<p><strong>PARA PUBLICACIÓN INMEDIATA · 1 de diciembre de 2026</strong></p>
+<h3 id="gratis-para-todo-colorado-williams-community-compass-re-ne-5-990-lugares-para-conseguir-ayuda-en-cualquier-tel-fono-en-ingl-s-y-espa-ol">Gratis para todo Colorado: Williams Community Compass reúne 5,990 lugares para conseguir ayuda en cualquier teléfono, en inglés y español</h3>
+<p><strong>DENVER, Colorado, 1 de diciembre de 2026.</strong> Williams Compass lanzó hoy <strong>Williams Community Compass</strong>, una guía gratuita y bilingüe para encontrar comida, refugio, duchas y lavandería, atención médica, beneficios, ayuda con identificación, ayuda legal, trabajo y vida comunitaria en Colorado desde cualquier teléfono, en <strong>williamscompass.com</strong>. Cuenta con una base de datos pública de <strong>5,990 recursos de Colorado</strong>, de los cuales <strong>674</strong> están verificados. Cada lugar muestra de dónde viene su información y cuándo se revisó por última vez. No se necesita cuenta y no hay anuncios.</p>
+<p>Kayla, una guía automatizada, responde en palabras sencillas, escritas o habladas. La aplicación también ofrece nueve guías de Derechos y Seguridad, ayuda de emergencia (911, 988 y 211), planes que funcionan sin internet, y acceso rápido a viajes médicos de Medicaid, reemplazo de tarjeta EBT, comidas y reducción de daños.</p>
+<p>Contacto de prensa: hello@williamscompass.com</p>
+<p class="endmark" aria-label="End of release">###</p>
+</section>
+</div></main>
+</body>
+</html>
