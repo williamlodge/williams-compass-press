@@ -1,15 +1,17 @@
 # Press Release — Williams Community Compass
 
-**FOR IMMEDIATE RELEASE · December 1, 2026**
+**FOR IMMEDIATE RELEASE · December 1, 2026 · Updated December 9, 2026**
 Media contact: Williams Compass · hello@williamscompass.com · williamscompass.com
 
 ---
 
-## Free for all of Colorado: Williams Community Compass puts 5,990 places to get help on any phone, in English and Spanish
+## Free for all of Colorado: Williams Community Compass puts places to get help on any phone, in English and Spanish
 
 ### A free, ad-free guide to food, shelter, showers, health care, benefits and your rights. Kayla, its automated guide, answers in plain words, and nobody needs an account.
 
-**DENVER, Colo., December 1, 2026.** Williams Compass today launched **Williams Community Compass**, a free, bilingual guide that helps people across Colorado find food, shelter, showers and laundry, health care, benefits, ID help, legal help, jobs and everyday community life from any phone. The app is live at **williamscompass.com**. Behind it is a public database of **5,990 Colorado resources**, **674** of them verified. Every listing shows where its information came from and when it was last checked.
+**Update, December 9, 2026.** This release was updated to match the current app. The app now runs on a new Williams Compass resource database. The resource figures, the database description and the review process below describe that new system. The December 1 version quoted figures from an earlier system that has been retired.
+
+**DENVER, Colo., December 1, 2026.** Williams Compass today launched **Williams Community Compass**, a free, bilingual guide that helps people across Colorado find food, shelter, showers and laundry, health care, benefits, ID help, legal help, jobs and everyday community life from any phone. The app is live at **williamscompass.com**. Behind it is an open Colorado resource database. On December 9, 2026 it lists **973** services from **356** organizations. Every listing shows where its information came from and when that source was last read. **None has yet been confirmed by a person**, so the app labels listings "Listed", not "Verified", until a reviewer checks them.
 
 Williams Community Compass is built for people who need help fast: on a cracked phone, with low battery and patchy data, often in a second language. It has no ads, needs no account, and asks for nothing personal.
 
@@ -23,7 +25,7 @@ When you are on the street, finding help is its own full-time job. The informati
 ## What it does
 
 - **Ask Kayla.** Type or speak a question in English or Spanish, like "Where can I eat today?" Kayla, an automated guide, shows real places nearby with Call, Directions and Save. She clearly says she is automated, and no account is needed.
-- **Browse 10 kinds of help:** Food, Shelter, Showers & laundry, Housing & benefits, Health, Transportation, ID & documents, Legal help, Family support and Work & jobs. Results come live from the Colorado resource database, with verified listings first.
+- **Browse 10 kinds of help:** Food, Shelter, Showers & laundry, Housing & benefits, Health, Transportation, ID & documents, Legal help, Family support and Work & jobs. Results come live from the Colorado resource database.
 - **Know before you go.** Each listing shows the address, posted hours, cost, entry rules, documents to bring, accessibility, phone and website. When something isn't known, the app says so. It never makes it up.
 - **Rights & Safety.** Nine plain-language guides in English and Spanish, each reviewed against official sources on November 30, 2026:
   - report a crime or an anonymous tip
@@ -41,7 +43,7 @@ When you are on the street, finding help is its own full-time job. The informati
 - **Quick help.** Shortcuts for a Medicaid ride to a medical appointment, replacing a lost EBT card, finding a hot meal, and harm reduction services. The app never asks for a PIN, card number or member ID.
 - **Build a plan.** Describe a goal in your own words and get simple steps. Download the plan as a file that opens with no internet, print it, or add it to your calendar.
 - **Explore your community.** Rec centers and pools, libraries, schools and community colleges, community centers, events, and parks and trails.
-- **Works offline.** Add it to your home screen. Saved places and plans stay on the phone.
+- **On your home screen.** Add it like an app. Saved places and plans stay on the phone.
 
 ## Honest by design
 
@@ -54,51 +56,31 @@ Williams Community Compass follows a few rules that most directories don't:
 
 ## The database: one source of truth for Colorado help
 
-Every answer in the app comes from the **Field Compass database**. It is a 43-table relational database that stores each place as connected records:
-- **Organizations, locations, services and service hours,** including weekly windows, last-entry cutoffs, holiday exceptions and time zones.
-- **Verification evidence and verification events,** recording what was checked, against which source, and when.
-- **Publication history and an audit log,** so every public change can be traced.
-- **Transit stops, weather and alert caches, guides, plans and shared plan links,** plus provider claims and public issue reports.
+Every answer in the app comes from the **Williams Compass resource database**. It stores each place as connected records:
+- **Organizations, services and locations,** with categories in English and Spanish.
+- **Service hours** as weekly windows, where the provider publishes them.
+- **Where each fact came from:** the source page for every listing and the date it was read.
+- **Verification records:** who checked a listing, how (phone, email, in person or the provider), and what they found.
 
-**How listings get in.** AI research agents (Kimi) gathered thousands of Colorado listings from public sources: city open data, nonprofit and agency websites, and public directories. Each listing names where it came from, and every new listing is held for staff review before it can go public. The intake pipeline includes:
-- **Website discovery.** A polite fetcher reads nonprofit and city websites, respecting robots.txt and waiting two seconds between requests. It turns each site's own published facts into an unverified draft listing.
-- **Public data imports.** For example, Colorado Department of Public Health and Environment and CU Denver Assistive Technology Partners data on senior meals, aging and disability offices, independent living and veterans offices, plus City and County of Denver open data.
-- **Nonprofit lead lists** from the IRS Exempt Organizations file, filtered to human-service organizations, so staff can pick new sites to add.
-- **Re-confirmation.** Listings are being re-confirmed one by one against each organization's own website. When the phone number or address matches, the source page is saved as evidence.
-- **Transit and mobility data:** RTD bus and rail stops and schedules, and Denver bike lanes and trails.
+**How listings get in.** An automated crawler reads the public websites of Colorado nonprofits and government agencies and turns each site's own published facts into a listing that names its source. Confidential locations, such as domestic violence shelters, never show an address.
 
-**What the public sees.** Only reviewed, approved records reach the public, through the app and the open API. Drafts, internal notes, verification notes, personal submissions and reviewer identities never leave the database. As of December 1, 2026 it holds **5,990 public listings in 20 categories, 674 of them verified.**
-
-## The panel: Project Hub, where listings are checked
-
-Behind the public app is **Project Hub**, a private staff panel where every listing is reviewed, corrected and approved. It is currently offline; its code and data are preserved. Access is limited to signed-in staff with **admin, editor or reviewer** roles, and every action is written to the audit log.
-
-- **Overview and search** across every record in the system.
-- **Resource editor** for every field: address and county, hours, cost, eligibility, required documents, accessibility, appointments, audience and categories, plus archiving with a reason.
-- **Imports:** inspect a file, preview exactly what will change, take a backup, then commit. Each row's matches and evidence can be inspected before anything is published, and records can be exported.
-- **Review queues** for new listings, corrections from the public, issue reports and verification.
-- **Provider claims:** service providers can claim and update their own listings, and every change goes to staff review.
-- **Sources:** a profile for every data source, with owner, terms and freshness.
-- **Categories:** create, merge, reorder and archive categories without breaking existing links.
-- **Guides** with full revision history, **training programs**, **files** linked to resources, sources and tasks, plus **tasks, notes and links** for running the project.
-- **Users and roles,** and a **read-only database browser** for checking records.
-- **AI-assisted proposals** (built, not yet switched on): an AI can compare a source page with a listing and suggest field-by-field changes, citing the exact evidence. It cannot publish anything. A human reviewer must approve every change through the normal workflow.
+**What "verified" means here.** A listing can only be marked verified after a person confirms it with the provider or an official source, and the database records that check. The database itself refuses a "verified" date without one. As of December 9, 2026 no listing has been verified yet. Reviews start with shelters, warming centers, meals, domestic violence services and crisis lines.
 
 ## Open data for anyone helping people
 
-The resource database behind the app is open to anyone through a free, read-only **public API** at `api.williamscompass.com/api/public/v1`. No key is needed. Outreach teams, libraries, developers and researchers can search resources by category, city and county, see verification dates and sources.
+The resource database behind the app is open to anyone through a free, read-only **public API** at `api.williamscompass.com/api/public/v1`. No key is needed. Outreach teams, libraries, developers and researchers can search resources by category, city and county, and see each listing's verification status and when its source was last read.
 
 ## Availability
 
-- **Free, now,** at **williamscompass.com**, also at homelessdenver.com. homelesscolorado.com redirects to williamscompass.com.
+- **Free, now,** at **williamscompass.com**. homelesscolorado.com redirects to williamscompass.com.
 - **On a phone:** open the site and choose **Add to Home Screen**. An Android app for Google Play is in preparation.
-- **Coverage:** statewide listings, deepest in the Denver metro (1,551 listings) and Boulder.
+- **Coverage:** listings across Colorado, including Denver (177), Boulder (69), Colorado Springs (49) and Aurora (31) as of December 9, 2026.
 - **Languages:** English and Spanish throughout.
 
 ## What's next
 
-- Verifying more listings, starting with food, the most-searched category.
-- Live bus and rail arrivals, nearby scooters, weather alerts and severe-weather shelter notices inside the new app. These ran in the earlier Field Compass directory and are being rebuilt into the new app.
+- Reviewing listings with providers, starting with shelters, warming centers, meals, domestic violence services and crisis lines.
+- Live bus and rail arrivals, weather alerts and severe-weather shelter notices inside the app.
 - An Android app on Google Play.
 - Partnerships with outreach teams, libraries, shelters and service providers to keep listings accurate.
 
@@ -116,21 +98,20 @@ The resource database behind the app is open to anyone through a free, read-only
 |---|---|
 | Product | Williams Community Compass |
 | Publisher | Williams Compass, Denver, Colorado |
-| Launched | December 1, 2026 (Field Compass beta earlier in 2026) |
+| Launched | December 1, 2026 |
 | Cost | Free. No ads. No account required |
-| Resources | 5,990 public Colorado listings · 674 verified · Denver 1,551 · Boulder 97 (Dec 1, 2026) |
-| Largest categories | Food & meals 1,398 · Mental health 1,264 · Health 1,071 · Benefits 460 · Recreation 381 · Housing & shelter 338 |
+| Resources | 973 Colorado services from 356 organizations · none person-verified yet · Denver 177 · Boulder 69 (Dec 9, 2026) |
+| Largest categories | Health care 277 · Community centers 200 · Food & meals 164 · Benefits 123 · Family & youth 114 · Mental health & crisis 104 · Housing & shelter 102 (a listing can be in more than one) |
 | Guides | 9 Rights & Safety guides, source-reviewed November 30, 2026 |
 | Languages | English, Spanish |
-| Platforms | Any modern phone or computer browser; installable to the home screen; works offline for saved items. Android app in preparation |
-| Database | Field Compass relational database (MariaDB/MySQL), 43 tables: services, locations, hours, verification evidence and events, publication history, audit log |
-| Staff panel | Project Hub (currently offline): review queues, resource editor, imports with preview and backup, sources, categories, guides, roles (admin, editor, reviewer) |
-| Public API | `api.williamscompass.com/api/public/v1`: resources, categories, activations; free, no key |
+| Platforms | Any modern phone or computer browser; installable to the home screen. Android app in preparation |
+| Database | Williams Compass resource database (PostgreSQL with PostGIS): organizations, services, locations, hours, source of every listing, verification records |
+| Public API | `api.williamscompass.com/api/public/v1`: resources and categories; free, no key |
 | Web | williamscompass.com |
 
 ## About Williams Compass
 
-Williams Compass turns lived experience into practical help, public understanding and meaningful change. Based in Denver, it builds free, ad-free tools for people navigating homelessness and poverty in Colorado, starting with Williams Community Compass and the Field Compass resource directory. Learn more at williamscompass.com.
+Williams Compass turns lived experience into practical help, public understanding and meaningful change. Based in Denver, it builds free, ad-free tools for people navigating homelessness and poverty in Colorado, starting with Williams Community Compass. Learn more at williamscompass.com.
 
 ## Media assets
 
@@ -141,20 +122,22 @@ Williams Compass turns lived experience into practical help, public understandin
 ## Notes for editors
 
 - Kayla is an automated, rule-based guide that answers from the app's own database and published guides. She is not a person, a lawyer or a caseworker. The app's Rights & Safety content is general information, not legal advice.
-- "Verified" means a listing's details were confirmed against official or provider sources on the date shown. It does not mean a place is open or has space today.
-- Live transit, scooter, weather and shelter-activation features are labeled sample data in the app until they are connected.
+- "Verified" means a person confirmed a listing's details with the provider or an official source on the date shown. It does not mean a place is open or has space today. "Listed" means the details come from the provider's own website and have not been checked by a person yet.
+- Live transit, weather and shelter-activation features are not connected yet. For severe-weather shelters the app points to the City of Denver and 2-1-1 Colorado.
 
 ---
 
 ## Comunicado de prensa (Español)
 
-**PARA PUBLICACIÓN INMEDIATA · 1 de diciembre de 2026**
+**PARA PUBLICACIÓN INMEDIATA · 1 de diciembre de 2026 · Actualizado el 9 de diciembre de 2026**
 
-### Gratis para todo Colorado: Williams Community Compass reúne 5,990 lugares para conseguir ayuda en cualquier teléfono, en inglés y español
+### Gratis para todo Colorado: Williams Community Compass reúne lugares para conseguir ayuda en cualquier teléfono, en inglés y español
 
-**DENVER, Colorado, 1 de diciembre de 2026.** Williams Compass lanzó hoy **Williams Community Compass**, una guía gratuita y bilingüe para encontrar comida, refugio, duchas y lavandería, atención médica, beneficios, ayuda con identificación, ayuda legal, trabajo y vida comunitaria en Colorado desde cualquier teléfono, en **williamscompass.com**. Cuenta con una base de datos pública de **5,990 recursos de Colorado**, de los cuales **674** están verificados. Cada lugar muestra de dónde viene su información y cuándo se revisó por última vez. No se necesita cuenta y no hay anuncios.
+**Actualización, 9 de diciembre de 2026.** Este comunicado se actualizó para coincidir con la aplicación actual. La aplicación ahora usa una nueva base de datos de recursos de Williams Compass, y las cifras de abajo corresponden a ese sistema. La versión del 1 de diciembre citaba cifras de un sistema anterior que ya se retiró.
 
-Kayla, una guía automatizada, responde en palabras sencillas, escritas o habladas. La aplicación también ofrece nueve guías de Derechos y Seguridad, ayuda de emergencia (911, 988 y 211), planes que funcionan sin internet, y acceso rápido a viajes médicos de Medicaid, reemplazo de tarjeta EBT, comidas y reducción de daños.
+**DENVER, Colorado, 1 de diciembre de 2026.** Williams Compass lanzó hoy **Williams Community Compass**, una guía gratuita y bilingüe para encontrar comida, refugio, duchas y lavandería, atención médica, beneficios, ayuda con identificación, ayuda legal, trabajo y vida comunitaria en Colorado desde cualquier teléfono, en **williamscompass.com**. Cuenta con una base de datos abierta de recursos de Colorado: el 9 de diciembre de 2026 incluye **973** servicios de **356** organizaciones. Cada lugar muestra de dónde viene su información y cuándo se leyó esa fuente. **Ninguno ha sido confirmado todavía por una persona**, por eso la aplicación los marca como "En la lista" y no como "Verificado" hasta que alguien los revise. No se necesita cuenta y no hay anuncios.
+
+Kayla, una guía automatizada, responde en palabras sencillas, escritas o habladas. La aplicación también ofrece nueve guías de Derechos y Seguridad, ayuda de emergencia (911, 988 y 211), planes que se pueden descargar y usar sin internet, y acceso rápido a viajes médicos de Medicaid, reemplazo de tarjeta EBT, comidas y reducción de daños.
 
 Contacto de prensa: hello@williamscompass.com
 
