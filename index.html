@@ -3,112 +3,139 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Williams Community Compass Launch</title>
+<title>Press release: Williams Community Compass launches in Colorado</title>
 <meta name="description" content="Press release: Williams Community Compass, a free bilingual Colorado help guide, launches across Colorado.">
 <link rel="canonical" href="https://williamscompass.com/press/">
+<meta name="theme-color" content="#fdf9ec">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Williams Compass">
+<meta property="og:site_name" content="Williams Community Compass">
 <meta property="og:title" content="Williams Community Compass launches: free help in Colorado, in English and Spanish">
 <meta property="og:description" content="A free, ad-free, bilingual guide to food, shelter, health care, benefits and your rights. No account needed.">
 <meta property="og:url" content="https://williamscompass.com/press/">
 <meta property="og:image" content="https://williamscompass.com/assets/williams-compass-social.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Nunito:wght@700;800;900&display=swap">
+<link rel="icon" href="/compass-app/assets/icon-192.png">
+<link rel="preload" href="/compass-app/assets/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/compass-app/assets/atkinson-regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* Layout: a news-release sheet. Slim masthead, a headline block with the live app beside the lead, then one reading column. */
+/* Same type, palette, header, cards and buttons as the Williams Community Compass app (src/styles.css). */
+@font-face{font-family:"Nunito";src:url("/compass-app/assets/nunito-latin.woff2") format("woff2");font-weight:600 900;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url("/compass-app/assets/atkinson-regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url("/compass-app/assets/atkinson-bold.woff2") format("woff2");font-weight:700;font-display:swap}
 :root{
-  --bg:oklch(0.976 0.025 91); --paper:oklch(0.993 0.012 91); --ink:oklch(0.29 0.052 158); --ink-soft:oklch(0.45 0.045 156);
-  --line:oklch(0.86 0.04 133); --sage:oklch(0.94 0.035 128); --apricot:oklch(0.84 0.12 75); --apricot-soft:oklch(0.95 0.05 82);
-  --band:oklch(0.29 0.052 158); --band-ink:oklch(0.97 0.02 91); --needle:oklch(0.72 0.14 66);
-  --display:"Nunito",ui-rounded,system-ui,sans-serif; --text:"Atkinson Hyperlegible",system-ui,sans-serif; --mono:ui-monospace,Menlo,monospace;
+  --forest-950:oklch(0.29 0.052 158); --forest-700:oklch(0.47 0.085 153); --cream:oklch(0.976 0.025 91); --paper:oklch(0.993 0.012 91);
+  --sage:oklch(0.89 0.055 132); --sage-light:oklch(0.94 0.035 128); --apricot:oklch(0.84 0.12 75); --apricot-light:oklch(0.93 0.07 80);
+  --sky-light:oklch(0.95 0.025 226); --lilac-light:oklch(0.94 0.025 314); --line:oklch(0.79 0.045 133); --focus:oklch(0.65 0.15 66);
+  --ink:var(--forest-950); --ink-soft:oklch(0.42 0.035 157);
+  --display:"Nunito",ui-rounded,system-ui,sans-serif; --text:"Atkinson Hyperlegible",system-ui,sans-serif;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:oklch(0.2 0.03 158); --paper:oklch(0.24 0.035 158); --ink:oklch(0.94 0.02 120); --ink-soft:oklch(0.8 0.03 130);
-  --line:oklch(0.36 0.04 150); --sage:oklch(0.3 0.045 150); --apricot:oklch(0.8 0.12 75); --apricot-soft:oklch(0.3 0.05 75);
-  --band:oklch(0.16 0.035 158); --band-ink:oklch(0.95 0.02 91); --needle:oklch(0.8 0.13 70); color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:oklch(0.2 0.03 158); --paper:oklch(0.24 0.035 158); --ink:oklch(0.94 0.02 120); --ink-soft:oklch(0.8 0.03 130);
-  --line:oklch(0.36 0.04 150); --sage:oklch(0.3 0.045 150); --apricot:oklch(0.8 0.12 75); --apricot-soft:oklch(0.3 0.05 75);
-  --band:oklch(0.16 0.035 158); --band-ink:oklch(0.95 0.02 91); --needle:oklch(0.8 0.13 70); color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 var(--text)}
-a{color:inherit;text-decoration-color:var(--needle);text-underline-offset:3px}
-a:focus-visible{outline:3px solid var(--needle);outline-offset:2px;border-radius:4px}
-.wrap{max-width:74rem;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-.mast{background:var(--band);color:var(--band-ink)}
-.mast .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;padding-block:.9rem}
-.brand{display:flex;gap:.6rem;align-items:center;font:900 1.05rem/1 var(--display)}
-.brand svg{width:1.6rem;height:1.6rem;color:var(--needle)}
-.mast-cta{font:800 .82rem/1 var(--display);color:var(--band-ink);text-decoration:none;border:1.5px solid color-mix(in oklch,var(--band-ink) 45%,transparent);padding:.55rem .8rem;border-radius:10px}
-.mast-cta:hover{background:color-mix(in oklch,var(--band-ink) 12%,transparent)}
-.brand{color:inherit;text-decoration:none}
-.cta-row{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;margin:1.6rem 0 .5rem}
-.cta{display:inline-block;font:900 1.02rem/1 var(--display);background:var(--band);color:var(--band-ink);text-decoration:none;padding:.95rem 1.2rem;border-radius:12px;box-shadow:0 8px 20px oklch(0.29 0.052 158/.18)}
-.cta:hover{filter:brightness(1.15)}
-.cta-row span{font-size:.9rem;color:var(--ink-soft)}
-.mast small{font:800 .74rem/1.3 var(--display);letter-spacing:.14em;text-transform:uppercase;opacity:.85}
-.top{padding-block:2.6rem 1rem;display:grid;grid-template-columns:minmax(0,1fr) 17rem;gap:3rem;align-items:start}
-.release{display:inline-block;font:900 .78rem/1 var(--display);letter-spacing:.16em;text-transform:uppercase;background:var(--apricot);color:oklch(0.29 0.052 158);padding:.45rem .7rem;border-radius:8px}
-.dateline-meta{font-size:.9rem;color:var(--ink-soft);margin:.9rem 0 0}
-h1{font:900 clamp(2rem,4.6vw,3.35rem)/1.06 var(--display);margin:1.1rem 0 1rem;text-wrap:balance;letter-spacing:-.01em}
-.deck{font:700 clamp(1.1rem,1.8vw,1.3rem)/1.45 var(--display);color:var(--ink-soft);margin:0 0 1.6rem;max-width:58ch;text-wrap:pretty}
-.lead p{max-width:66ch}
-.lead p:first-child::first-line{font-weight:700}
-.hero-phone{position:sticky;top:1.5rem;margin:0}
-.hero-phone img{display:block;width:100%;height:auto;aspect-ratio:390/760;object-fit:cover;object-position:top;border-radius:26px;border:7px solid var(--band);box-shadow:0 22px 44px oklch(0.29 0.052 158/.22);max-width:100%}
-.hero-phone figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.6rem;text-align:center}
-main.wrap{padding-block:1rem 4rem}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--cream)}
+body{min-width:280px;font:17px/1.6 var(--text);color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+h1,h2,h3,strong,.btn{font-family:var(--display)}
+h1,h2,h3{line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+img{display:block;max-width:100%}
+.shell{width:100%;max-width:70rem;margin-inline:auto;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.skip{position:fixed;z-index:9;top:8px;left:8px;padding:10px 16px;color:var(--paper);background:var(--ink);border-radius:8px;transform:translateY(-150%)}
+.skip:focus{transform:none}
+/* Header: identical to the app */
+.site-header{background:var(--paper);border-bottom:1px solid oklch(0.85 0.025 110)}
+.header-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding-block:10px}
+.brand{display:flex;align-items:center;gap:9px;min-width:0;text-decoration:none}
+.brand svg{width:38px;height:44px;flex:0 0 auto;color:var(--ink)}
+.brand-copy{display:flex;flex-direction:column;line-height:1.08}
+.brand-copy strong{max-width:170px;font-size:15px;font-weight:900;letter-spacing:-.02em}
+.brand-copy span{margin-top:4px;font-size:14px}
+.header-actions{display:flex;gap:6px}
+.utility{min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1.5px solid var(--ink);border-radius:10px;background:var(--paper);font:800 14px/1 var(--display);text-decoration:none}
+.utility:hover{background:var(--sage-light)}
+/* Buttons: the app's primary and secondary buttons */
+.btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;border:2px solid var(--ink);border-radius:12px;font-weight:900;line-height:1.1;text-decoration:none;transition:background-color .16s ease-out,transform .16s ease-out}
+.btn:active{transform:scale(.96)}
+.btn-primary{color:var(--paper);background:var(--ink)}
+.btn-primary:hover{background:var(--forest-700)}
+.btn-secondary{color:var(--ink);background:var(--paper)}
+.btn-secondary:hover{color:var(--paper);background:var(--ink)}
+.eyebrow{font:900 12px/1.2 var(--display);letter-spacing:.11em;text-transform:uppercase}
+/* Hero: like the Ask Kayla card */
+.top{display:grid;grid-template-columns:minmax(0,1fr) 16.5rem;gap:2rem;align-items:start;padding-block:18px 8px}
+.hero{padding:22px;border:1.5px solid var(--line);border-radius:20px;background:var(--sage)}
+.hero-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.hero-heading{display:flex;gap:11px;align-items:center}
+.hero-heading img{width:40px;height:40px;object-fit:contain}
+.hero-avatar{flex:0 0 56px;width:56px;height:57px;object-fit:cover;object-position:50% 15%;border-radius:50%}
+.dateline-meta{margin-top:2px;font-size:14px;color:var(--ink-soft)}
+h1{margin:18px 0 12px;font-size:clamp(1.9rem,4.4vw,3.1rem);font-weight:900}
+.deck{font:700 clamp(1.05rem,1.7vw,1.25rem)/1.45 var(--display);max-width:60ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.phone{position:sticky;top:18px}
+.phone img{width:100%;height:auto;aspect-ratio:390/760;object-fit:cover;object-position:top;border:1.5px solid var(--ink);border-radius:22px;box-shadow:0 14px 34px oklch(0.29 0.052 158/.12)}
+.phone figcaption{margin-top:8px;font-size:14px;text-align:center;color:var(--ink-soft)}
+/* Reading column */
+main{padding-block:8px 56px}
 .col{max-width:46rem}
-.sec{padding-top:2.2rem;margin-top:2.2rem;border-top:1px solid var(--line)}
-h2{font:900 clamp(1.4rem,2.4vw,1.85rem)/1.2 var(--display);margin:0 0 .9rem;text-wrap:balance}
+.lead{margin-top:22px}
+.lead p,.sec p,li{max-width:68ch}
+.lead p+p{margin-top:14px}
+.update{margin:0 0 18px;padding:14px 16px;border:1.5px solid var(--ink);border-radius:14px;background:var(--apricot-light)}
+.sec{margin-top:40px}
+.sec>p+p,.sec>p+ul,.sec>ul+p{margin-top:12px}
+h2{margin-bottom:12px;font-size:clamp(1.5rem,2.6vw,2rem);font-weight:900}
+h3{margin:22px 0 8px;font-size:1.2rem;font-weight:900}
 .secno{display:none}
-h3{font:800 1.2rem/1.3 var(--display);margin:1.6rem 0 .5rem;text-wrap:balance}
-p,li{max-width:68ch}
-ul,ol{padding-left:1.25rem;margin:.4rem 0 1rem}
-li{margin:.4rem 0}
-li>p{margin:.3rem 0 .6rem}
-li::marker{color:var(--needle)}
-code{font:.82em var(--mono);background:var(--sage);padding:.08rem .35rem;border-radius:6px;overflow-wrap:anywhere}
-blockquote{margin:1.6rem 0;padding:0 0 0 1.3rem;border-left:4px solid var(--apricot)}
-blockquote p{font:800 clamp(1.15rem,2vw,1.4rem)/1.4 var(--display);margin:0 0 .5rem;text-wrap:pretty}
-blockquote cite{font-style:normal;font-size:.92rem;color:var(--ink-soft)}
-.table-wrap{overflow-x:auto;margin:.8rem 0 1.2rem;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
-table{border-collapse:collapse;width:100%;font-size:.92rem;line-height:1.45}
+ul,ol{margin:10px 0 0;padding-left:1.3rem}
+li{margin:6px 0}
+li::marker{color:var(--forest-700)}
+code{font:.85em ui-monospace,Menlo,monospace;background:var(--sage-light);padding:.1rem .35rem;border-radius:6px;overflow-wrap:anywhere}
+blockquote{margin:22px 0;padding:16px 18px;border:1.5px solid var(--ink);border-radius:14px;background:var(--lilac-light)}
+blockquote p{font:800 clamp(1.1rem,2vw,1.3rem)/1.4 var(--display)}
+blockquote p+p{margin-top:6px;font:400 15px/1.5 var(--text);color:var(--ink-soft)}
+.table-wrap{margin-top:12px;overflow-x:auto;border:1.5px solid var(--line);border-radius:20px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45}
 thead{display:none}
-td{padding:.6rem .85rem;border-top:1px solid var(--line);vertical-align:top}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
 tr:first-child td{border-top:0}
-td:first-child{font:800 .82rem/1.4 var(--display);letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);width:9.5rem}
-.shots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.9rem;margin:1rem 0 .5rem}
+td:first-child{width:10rem;font:900 12px/1.5 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.shots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:14px}
 .shots figure{margin:0}
-.shots img{display:block;width:100%;height:auto;aspect-ratio:390/640;object-fit:cover;object-position:top;border-radius:14px;border:4px solid var(--band);max-width:100%}
-.shots figcaption{font-size:.78rem;line-height:1.3;color:var(--ink-soft);margin-top:.4rem}
-.es{background:var(--apricot-soft);border:0;border-radius:20px;padding:1.6rem 1.6rem .6rem;margin-top:2.5rem}
-.endmark{text-align:center;font:900 1.2rem/1 var(--display);letter-spacing:.4em;color:var(--ink-soft);margin:2.5rem auto 0}
-@media (max-width:860px){.top{grid-template-columns:1fr;gap:1.5rem}.hero-phone{position:static;max-width:15rem}.shots{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:480px){body{font-size:17px}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}td:first-child{width:7rem}}
+.shots img{width:100%;height:auto;aspect-ratio:390/640;object-fit:cover;object-position:top;border:1.5px solid var(--ink);border-radius:16px}
+.shots figcaption{margin-top:6px;font-size:13px;line-height:1.3;color:var(--ink-soft)}
+.es{margin-top:44px;padding:22px;border:1.5px solid var(--line);border-radius:20px;background:var(--sky-light)}
+.endmark{margin:28px auto 0;text-align:center;font:900 1.1rem/1 var(--display);letter-spacing:.4em;color:var(--ink-soft)}
+.site-footer{border-top:1px solid oklch(0.85 0.025 110);background:var(--paper)}
+.site-footer .shell{padding-block:22px 30px;font-size:15px}
+.site-footer strong{display:block;margin-bottom:6px}
+.site-footer p+p{margin-top:8px}
+@media (max-width:900px){.top{grid-template-columns:1fr}.phone{position:static;max-width:15rem;margin-inline:auto}.shots{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:480px){.hero{padding:18px}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}td:first-child{width:7rem}.brand-copy strong{max-width:120px}.utility.app-link{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<header class="mast"><div class="wrap">
-  <a class="brand" href="https://williamscompass.com/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5l2.6 8.5L12 20.5 9.4 12z" fill="currentColor"/></svg>Williams Compass</a>
-  <a class="mast-cta" href="https://williamscompass.com/">Open the app →</a>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header"><div class="shell header-inner">
+  <a class="brand" href="/" aria-label="Williams Community Compass Colorado, home"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 29 19 45 24 29 29 24 45 19 29 3 24 19 19Z" fill="currentColor"/><path d="m24 12 3 9 9 3-9 3-3 9-3-9-9-3 9-3Z" fill="var(--paper)"/><circle cx="24" cy="24" r="3" fill="currentColor"/></svg><span class="brand-copy"><strong>Williams Community Compass</strong><span>Colorado</span></span></a>
+  <nav class="header-actions" aria-label="Press release"><a class="utility" href="#comunicado-de-prensa-espa-ol" hreflang="es" lang="es">Español</a><a class="utility app-link" href="/">Open the app</a></nav>
 </div></header>
-<div class="wrap top">
-  <div>
-    <span class="release">For immediate release</span>
-    <p class="dateline-meta">December 1, 2026 · Updated December 9, 2026 · Media contact: Williams Compass · hello@williamscompass.com · williamscompass.com</p>
-    <h1>Free for all of Colorado: Williams Community Compass puts places to get help on any phone, in English and Spanish</h1>
+<div class="shell top">
+  <section class="hero" aria-labelledby="release-title">
+    <div class="hero-top">
+      <div class="hero-heading"><img src="/compass-app/assets/williams-community-compass-mark.png" alt="" width="40" height="40"><div><p class="eyebrow">Press release · For immediate release</p><p class="dateline-meta">December 1, 2026 · Updated December 9, 2026</p></div></div>
+      <img class="hero-avatar" src="/compass-app/assets/kayla-waving.png" alt="" width="56" height="57">
+    </div>
+    <h1 id="release-title">Free for all of Colorado: Williams Community Compass puts places to get help on any phone, in English and Spanish</h1>
     <p class="deck">A free, ad-free guide to food, shelter, showers, health care, benefits and your rights. Kayla, its automated guide, answers in plain words, and nobody needs an account.</p>
-    <div class="lead"><p><strong>Update, December 9, 2026.</strong> This release was updated to match the current app. The app now runs on a new Williams Compass resource database. The resource figures, the database description and the review process below describe that new system. The December 1 version quoted figures from an earlier system that has been retired.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="/">Open Williams Community Compass</a><a class="btn btn-secondary" href="#comunicado-de-prensa-espa-ol" hreflang="es" lang="es">Leer en español</a></div>
+  </section>
+  <figure class="phone"><img src="screens/home.png" alt="The Williams Community Compass home screen with Ask Kayla" width="390" height="844"><figcaption><a href="/">Live at williamscompass.com</a></figcaption></figure>
+</div>
+<main id="main" class="shell"><div class="col">
+<div class="lead"><p class="update"><strong>Update, December 9, 2026.</strong> This release was updated to match the current app. The app now runs on a new Williams Compass resource database. The resource figures, the database description and the review process below describe that new system. The December 1 version quoted figures from an earlier system that has been retired.</p>
 <p><strong>DENVER, Colo., December 1, 2026.</strong> Williams Compass today launched <strong>Williams Community Compass</strong>, a free, bilingual guide that helps people across Colorado find food, shelter, showers and laundry, health care, benefits, ID help, legal help, jobs and everyday community life from any phone. The app is live at <strong>williamscompass.com</strong>. Behind it is an open Colorado resource database. On December 9, 2026 it lists <strong>973</strong> services from <strong>356</strong> organizations. Every listing shows where its information came from and when that source was last read. <strong>None has yet been confirmed by a person</strong>, so the app labels listings "Listed", not "Verified", until a reviewer checks them.</p>
 <p>Williams Community Compass is built for people who need help fast: on a cracked phone, with low battery and patchy data, often in a second language. It has no ads, needs no account, and asks for nothing personal.</p>
 <blockquote><p>"Truth over completeness. Williams Community Compass never invents an address, phone number or opening time. If something is not known, it says so."</p><cite>— Williams Compass design principles</cite></blockquote></div>
-    <p class="cta-row"><a class="cta" href="https://williamscompass.com/">Open Williams Community Compass →</a><span>Live now at williamscompass.com. Free, no account.</span></p>
-  </div>
-  <figure class="hero-phone"><img src="screens/home.png" alt="The Williams Community Compass home screen with Ask Kayla" width="390" height="1600"><figcaption><a href="https://williamscompass.com/">Live at williamscompass.com</a> · December 1, 2026</figcaption></figure>
-</div>
-<main class="wrap"><div class="col">
 <section class="sec" id="the-problem" aria-labelledby="h-the-problem">
 <h2 id="h-the-problem">The problem</h2>
 <p>When you are on the street, finding help is its own full-time job. The information is scattered, out of date, or buried behind phone trees, and people are trying to find it on a cracked phone with 10 percent battery. Williams Community Compass puts it in one place that tells you, honestly and quickly, where to go next.</p>
@@ -161,16 +188,20 @@ td:first-child{font:800 .82rem/1.4 var(--display);letter-spacing:.04em;text-tran
 <h2 id="h-notes-for-editors">Notes for editors</h2>
 <ul><li>Kayla is an automated, rule-based guide that answers from the app's own database and published guides. She is not a person, a lawyer or a caseworker. The app's Rights &amp; Safety content is general information, not legal advice.</li><li>"Verified" means a person confirmed a listing's details with the provider or an official source on the date shown. It does not mean a place is open or has space today. "Listed" means the details come from the provider's own website and have not been checked by a person yet.</li><li>Live transit, weather and shelter-activation features are not connected yet. For severe-weather shelters the app points to the City of Denver and 2-1-1 Colorado.</li></ul>
 </section>
-<section class="sec" aria-labelledby="h-screens"><h2 id="h-screens">Screens from the live app</h2><div class="shots"><figure><img src="screens/home.png" alt="Ask Kayla on the home screen, screenshot of the live app" loading="lazy" width="390" height="1600"><figcaption>Ask Kayla on the home screen</figcaption></figure><figure><img src="screens/browse-food.png" alt="Live food listings in Denver, screenshot of the live app" loading="lazy" width="390" height="1600"><figcaption>Live food listings in Denver</figcaption></figure><figure><img src="screens/rights-misconduct.png" alt="Police misconduct guide, screenshot of the live app" loading="lazy" width="390" height="1600"><figcaption>Police misconduct guide</figcaption></figure><figure><img src="screens/urgent.png" alt="Emergency &amp; Urgent Help, screenshot of the live app" loading="lazy" width="390" height="1600"><figcaption>Emergency &amp; Urgent Help</figcaption></figure><figure><img src="screens/plan.png" alt="Build a plan, screenshot of the live app" loading="lazy" width="390" height="1600"><figcaption>Build a plan</figcaption></figure><figure><img src="screens/explore.png" alt="Explore your community, screenshot of the live app" loading="lazy" width="390" height="1600"><figcaption>Explore your community</figcaption></figure></div></section><section class="sec es" lang="es" id="comunicado-de-prensa-espa-ol" aria-labelledby="h-comunicado-de-prensa-espa-ol">
+<section class="sec" aria-labelledby="h-screens"><h2 id="h-screens">Screens from the live app</h2><div class="shots"><figure><img src="screens/home.png" alt="Ask Kayla on the home screen, screenshot of the live app" loading="lazy" width="390" height="844"><figcaption>Ask Kayla on the home screen</figcaption></figure><figure><img src="screens/browse-food.png" alt="Live food listings in Denver, screenshot of the live app" loading="lazy" width="390" height="844"><figcaption>Live food listings in Denver</figcaption></figure><figure><img src="screens/rights-misconduct.png" alt="Police misconduct guide, screenshot of the live app" loading="lazy" width="390" height="844"><figcaption>Police misconduct guide</figcaption></figure><figure><img src="screens/urgent.png" alt="Emergency &amp; Urgent Help, screenshot of the live app" loading="lazy" width="390" height="844"><figcaption>Emergency &amp; Urgent Help</figcaption></figure><figure><img src="screens/plan.png" alt="Build a plan, screenshot of the live app" loading="lazy" width="390" height="844"><figcaption>Build a plan</figcaption></figure><figure><img src="screens/explore.png" alt="Explore your community, screenshot of the live app" loading="lazy" width="390" height="844"><figcaption>Explore your community</figcaption></figure></div></section><section class="sec es" lang="es" id="comunicado-de-prensa-espa-ol" aria-labelledby="h-comunicado-de-prensa-espa-ol">
 <h2 id="h-comunicado-de-prensa-espa-ol">Comunicado de prensa (Español)</h2>
 <p><strong>PARA PUBLICACIÓN INMEDIATA · 1 de diciembre de 2026 · Actualizado el 9 de diciembre de 2026</strong></p>
 <h3 id="gratis-para-todo-colorado-williams-community-compass-re-ne-lugares-para-conseguir-ayuda-en-cualquier-tel-fono-en-ingl-s-y-espa-ol">Gratis para todo Colorado: Williams Community Compass reúne lugares para conseguir ayuda en cualquier teléfono, en inglés y español</h3>
-<p><strong>Actualización, 9 de diciembre de 2026.</strong> Este comunicado se actualizó para coincidir con la aplicación actual. La aplicación ahora usa una nueva base de datos de recursos de Williams Compass, y las cifras de abajo corresponden a ese sistema. La versión del 1 de diciembre citaba cifras de un sistema anterior que ya se retiró.</p>
+<p class="update"><strong>Actualización, 9 de diciembre de 2026.</strong> Este comunicado se actualizó para coincidir con la aplicación actual. La aplicación ahora usa una nueva base de datos de recursos de Williams Compass, y las cifras de abajo corresponden a ese sistema. La versión del 1 de diciembre citaba cifras de un sistema anterior que ya se retiró.</p>
 <p><strong>DENVER, Colorado, 1 de diciembre de 2026.</strong> Williams Compass lanzó hoy <strong>Williams Community Compass</strong>, una guía gratuita y bilingüe para encontrar comida, refugio, duchas y lavandería, atención médica, beneficios, ayuda con identificación, ayuda legal, trabajo y vida comunitaria en Colorado desde cualquier teléfono, en <strong>williamscompass.com</strong>. Cuenta con una base de datos abierta de recursos de Colorado: el 9 de diciembre de 2026 incluye <strong>973</strong> servicios de <strong>356</strong> organizaciones. Cada lugar muestra de dónde viene su información y cuándo se leyó esa fuente. <strong>Ninguno ha sido confirmado todavía por una persona</strong>, por eso la aplicación los marca como "En la lista" y no como "Verificado" hasta que alguien los revise. No se necesita cuenta y no hay anuncios.</p>
 <p>Kayla, una guía automatizada, responde en palabras sencillas, escritas o habladas. La aplicación también ofrece nueve guías de Derechos y Seguridad, ayuda de emergencia (911, 988 y 211), planes que se pueden descargar y usar sin internet, y acceso rápido a viajes médicos de Medicaid, reemplazo de tarjeta EBT, comidas y reducción de daños.</p>
 <p>Contacto de prensa: hello@williamscompass.com</p>
 <p class="endmark" aria-label="End of release">###</p>
 </section>
 </div></main>
+<footer class="site-footer"><div class="shell">
+  <p><strong>Media contact</strong>Williams Compass · hello@williamscompass.com · williamscompass.com</p>
+  <p>Williams Community Compass is a project of Williams Compass, Denver, Colorado. In an emergency call 911. For crisis support call or text 988. For more help dial 2-1-1.</p>
+</div></footer>
 </body>
 </html>
