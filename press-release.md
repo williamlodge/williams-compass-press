@@ -56,7 +56,7 @@ When you are on the street, finding help is its own full-time job. The informati
 - **Documented open API and GitHub contributions.** An OpenAPI description and contribution forms are drafted in the same repository.
 - **Events calendar.** The app can show dated events, but no event source has been approved yet. A National Park Service events connection is built but switched off; city calendars need each city's written permission first.
 - **Beyond Denver and Colorado.** Maps and official facility data cover Denver, plus parks and playgrounds in Boulder; listings cover Colorado. Nationwide coverage is a long-term goal, not a current feature.
-- **An Android app and optional accounts.**
+- **Phone apps: coming to Google Play and the App Store.** Williams Community Compass will be available as an app for Android and iPhone. Until then it works in any phone browser at williamscompass.com, with no download. Optional accounts are also in development.
 
 ## Human oversight and responsible AI
 
@@ -146,6 +146,7 @@ To talk about funding or a partnership: hello@williamscompass.com or williamscom
 | Open data | Williams Compass Open Resource Network on GitHub (format and tools; first data release pending a licence decision) |
 | Tutorial | williamscompass.com/about/ |
 | Web | williamscompass.com |
+| Phone apps | Coming to Google Play and the App Store; works in any phone browser today |
 
 ## Descriptions
 
@@ -179,7 +180,7 @@ De la experiencia vivida a una infraestructura digital abierta: una plataforma i
 > "Los mayores expertos en recursos comunitarios suelen ser las personas que dependen de ellos. No deberíamos simplemente construir tecnología para las comunidades; deberíamos construirla con ellas."
 > — William Lodge, fundador de Williams Compass (traducción del inglés)
 
-La cobertura fuera de Colorado es una meta a largo plazo, no una función actual. Williams Compass aún no tiene la exención federal 501(c)(3); las contribuciones pueden no ser deducibles de impuestos.
+La app llegará pronto a Google Play y a la App Store; mientras tanto funciona en cualquier navegador del teléfono en williamscompass.com, sin descargar nada. La cobertura fuera de Colorado es una meta a largo plazo, no una función actual. Williams Compass aún no tiene la exención federal 501(c)(3); las contribuciones pueden no ser deducibles de impuestos.
 
 Contacto de prensa: hello@williamscompass.com
 
