@@ -23,8 +23,12 @@ As of today, anyone can suggest a missing resource or a correction from inside t
 - **Community contributions** open on category pages and listings, in eight kinds of suggestion: add a missing resource, suggest a correction, confirm information, report wrong hours, report a closure, report an accessibility barrier, submit an event or class, and suggest a better category.
 - **Four automated revalidation schedules** running: daily, weekly, every two weeks and monthly.
 - **Production checks after the release:** 240 of 240 acceptance tests and 34 of 34 live browser checks passed, and 390 homelessdenver.com pages were checked with no problems found.
+- **Housing help** now covers housing assistance only: 34 listings for rent and move-in help, eviction prevention, housing vouchers, and utility and mortgage help.
+- **79 City of Boulder parks and 64 playgrounds** from the City's open data (CC0), each credited to its source.
+- **A public data transparency page** at williamscompass.com/about/data/ shows live counts, county coverage, sources with their licences, and known gaps.
+- **61 of 64 Colorado counties** have at least one listing. Records for the other three (Cheyenne, Jackson and Mineral) have been researched and are first in line for review by a person. Research is not verification, and nothing is published before that review.
 
-Facility and library counts were read from the live public API on December 10, 2026. Test results are from the December 10 release log.
+Facility, library, housing and county counts were read from the live public API on December 10, 2026. Test results are from the December 10 release log.
 
 ## From a resource navigator to open infrastructure
 
@@ -37,17 +41,20 @@ When you are on the street, finding help is its own full-time job. The informati
 - **AI-assisted research, human decisions.** AI tools help find public sources, read provider pages and propose new listings or corrections. The current listings were gathered this way, and each one names its source page and the date it was read.
 - **Automated revalidation.** Since December 10, 2026, four schedules re-read listings' source pages and flag changes, broken pages and possible closures for a person to review. They never edit a listing.
 - **Structured classification.** Category pages use structured records, such as the kind of service or facility, never keyword matching. When there is no data, the app says "not in our data yet", never "none exist".
-- **Maps and outdoor recreation.** In Denver: a map with live RTD departures, recreation centers, pools, splash pads, libraries, and parks, trails, playgrounds and dog parks from the City's official map data, plus Denver's official cold-weather shelter status.
+- **Maps and outdoor recreation.** In Denver: a map with live RTD departures, recreation centers, pools, splash pads, libraries, and parks, trails, playgrounds and dog parks from the City's official map data, plus Denver's official cold-weather shelter status. In Boulder: city parks and playgrounds from the City of Boulder's open data.
+- **Housing help.** Housing assistance only: rent, eviction prevention, vouchers, utility and mortgage help.
+- **Data transparency.** A public page with live counts, county coverage, sources, licences and known gaps.
 - **Rights & Safety.** Nine plain-language guides in English and Spanish, reviewed against official sources on November 30, 2026.
 - **Free and open access.** Free, no ads, no account, English and Spanish. A free, read-only public API at `williamscompass.com/api/public/v1` needs no key.
 
 ## In development, not available yet
 
 - **Person verification.** The review tool and verification program are built, but no listing has been verified by a person yet. Reviews start with shelters, meals, crisis and domestic violence services.
-- **Open datasets.** The data format, validator and export tools are public on GitHub as the Williams Compass Open Resource Network. The first data release waits on a data-licence decision.
+- **Volunteers and provider confirmations.** Built and being tested: trained volunteers will review the listings assigned to them, and providers will confirm their own hours, services, eligibility, locations and contact details. Every action is recorded; a provider's change reaches the listing only after staff check it, and it is shown as "confirmed by the provider", not as verified by Williams Compass.
+- **Open datasets.** The data format, validator and export tools are public on GitHub as the Williams Compass Open Resource Network. Written rules cover sources, licences and privacy, and the format is ready for any US state; only Colorado has data. The first data release waits on a data-licence decision.
 - **Documented open API and GitHub contributions.** An OpenAPI description and contribution forms are drafted in the same repository.
-- **Events calendar.** The app can show dated events, but no event source has been approved yet.
-- **Beyond Denver and Colorado.** Maps and official facility data cover Denver; listings cover Colorado. Nationwide coverage is a long-term goal, not a current feature.
+- **Events calendar.** The app can show dated events, but no event source has been approved yet. A National Park Service events connection is built but switched off; city calendars need each city's written permission first.
+- **Beyond Denver and Colorado.** Maps and official facility data cover Denver, plus parks and playgrounds in Boulder; listings cover Colorado. Nationwide coverage is a long-term goal, not a current feature.
 - **An Android app and optional accounts.**
 
 ## Human oversight and responsible AI
@@ -113,7 +120,7 @@ To talk about funding or a partnership: hello@williamscompass.com or williamscom
 - **November 30, 2026:** nine Rights & Safety guides reviewed against official sources.
 - **December 1, 2026:** Williams Community Compass launches at williamscompass.com.
 - **December 9, 2026:** the app moves to the new Williams Compass resource database and every sample listing is removed; Map tab with live RTD departures; Denver's official cold-weather shelter status; interactive tutorial at williamscompass.com/about/.
-- **December 10, 2026:** 75 Denver recreation facilities and 26 library branches from official City data; category pages built on structured data; community contributions open; four automated revalidation schedules start; the Open Resource Network data format is published on GitHub.
+- **December 10, 2026:** 75 Denver recreation facilities and 26 library branches from official City data; category pages built on structured data; community contributions open; four automated revalidation schedules start; the Open Resource Network data format is published on GitHub; Housing help limited to housing assistance; City of Boulder parks and playgrounds; a public data transparency page.
 
 ---
 
@@ -128,6 +135,9 @@ To talk about funding or a partnership: hello@williamscompass.com or williamscom
 | Cost | Free. No ads. No account required |
 | Listings | 972 published Colorado services in 61 counties (December 10, 2026); none verified by a person yet |
 | Denver places | 75 recreation facilities (31 recreation centers, 32 pools, 12 splash pads); 26 library branches (December 10, 2026) |
+| Boulder places | 79 city parks and 64 playgrounds, City of Boulder open data, CC0 (December 10, 2026) |
+| Housing help | 34 housing-assistance listings (December 10, 2026) |
+| Transparency | williamscompass.com/about/data/ |
 | Contributions | 8 kinds of suggestion, reviewed by a person; no account |
 | Revalidation | 4 automated schedules: daily, weekly, every two weeks, monthly |
 | Languages | English, Spanish |
