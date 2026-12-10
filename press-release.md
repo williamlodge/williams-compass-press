@@ -46,14 +46,13 @@ When you are on the street, finding help is its own full-time job. The informati
 - **Housing help.** Housing assistance only: rent, eviction prevention, vouchers, utility and mortgage help.
 - **Data transparency.** A public page with live counts, county coverage, sources, licences and known gaps.
 - **Rights & Safety.** Nine plain-language guides in English and Spanish, reviewed against official sources on November 30, 2026.
-- **Free and open access.** Free, no ads, no account, English and Spanish. A free, read-only public API at `williamscompass.com/api/public/v1` needs no key.
+- **Free and open access.** Free, no ads, no account, English and Spanish. A free, read-only public API at `williamscompass.com/api/public/v1` needs no key; its documentation is on the developer page, williamscompass.com/developers/.
+- **Open data.** Released December 10, 2026 on GitHub as Williams Compass Open Data: 382 public places (parks, playgrounds, pools, splash pads and dog parks) from Boulder and Denver open data, in GeoJSON, CSV and JSON, with schemas, a validator and contribution forms. The 972 community resource listings will follow once their data licence is set.
 
 ## In development, not available yet
 
 - **Person verification.** The review tool and verification program are built, but no listing has been verified by a person yet. Reviews start with shelters, meals, crisis and domestic violence services.
 - **Volunteers and provider confirmations.** Built and being tested: trained volunteers will review the listings assigned to them, and providers will confirm their own hours, services, eligibility, locations and contact details. Every action is recorded; a provider's change reaches the listing only after staff check it, and it is shown as "confirmed by the provider", not as verified by Williams Compass.
-- **Open datasets.** Open data, schemas, the validator and API documentation are public on GitHub as Williams Compass Open Data. Written rules cover sources, licences and privacy, and the format is ready for any US state; only Colorado has data. The first release (December 10, 2026) has 382 public places from Boulder and Denver open data; the community resource listings wait on a data-licence decision.
-- **Documented open API and GitHub contributions.** An OpenAPI description and contribution forms are drafted in the same repository.
 - **Events calendar.** The app can show dated events, but no event source has been approved yet. A National Park Service events connection is built but switched off; city calendars need each city's written permission first.
 - **Beyond Denver and Colorado.** Maps and official facility data cover Denver, plus parks and playgrounds in Boulder; listings cover Colorado. Nationwide coverage is a long-term goal, not a current feature.
 - **Phone apps for Google Play and the App Store.** In development: Williams Community Compass as an app for Android and iPhone. Until then it works in any phone browser at williamscompass.com, with no download. Optional accounts are also in development.
