@@ -55,7 +55,7 @@ When you are on the street, finding help is its own full-time job. The informati
 - **Volunteers and provider confirmations.** Built and being tested: trained volunteers will review the listings assigned to them, and providers will confirm their own hours, services, eligibility, locations and contact details. Every action is recorded; a provider's change reaches the listing only after staff check it, and it is shown as "confirmed by the provider", not as verified by Williams Compass.
 - **Events calendar.** The app can show dated events, but no event source has been approved yet. A National Park Service events connection is built but switched off; city calendars need each city's written permission first.
 - **Beyond Denver and Colorado.** Maps and official facility data cover Denver, plus parks and playgrounds in Boulder; listings cover Colorado. Nationwide coverage is a long-term goal, not a current feature.
-- **Phone apps for Google Play and the App Store.** In development: Williams Community Compass as an app for Android and iPhone. Until then it works in any phone browser at williamscompass.com, with no download. Optional accounts are also in development.
+- **Phone apps for Google Play and the App Store.** In development: Williams Community Compass as an app for Android and iPhone. An early test version of the Android app (1.0.0) can already be [downloaded as an APK](https://williamscompass.com/download/williams-community-compass-1.0.0.apk); it has not been tested on many phones yet and is not on Google Play. Until the store apps are ready, it works in any phone browser at williamscompass.com, with no download. Optional accounts are also in development.
 - **24/7 help and guidance by text and phone.** In development, not available yet. In an emergency call 911; for crisis support call or text 988.
 
 ## Human oversight and responsible AI
@@ -146,7 +146,7 @@ To talk about funding or a partnership: hello@williamscompass.com or williamscom
 | Open data | Williams Compass Open Data on GitHub: 972 resource listings (CC BY 4.0) and 382 public places. Developer page: williamscompass.com/developers/ |
 | Tutorial | williamscompass.com/about/ |
 | Web | williamscompass.com |
-| Phone apps | Google Play and App Store apps in development; works in any phone browser today |
+| Phone apps | Android early test version (APK 1.0.0) at williamscompass.com/download/; Google Play and App Store apps in development; works in any phone browser today |
 | Text and phone | 24/7 help and guidance by text and phone, in development; not available yet |
 
 ## Descriptions
@@ -181,7 +181,7 @@ De la experiencia vivida a una infraestructura digital abierta: una plataforma i
 > "Los mayores expertos en recursos comunitarios suelen ser las personas que dependen de ellos. No deberíamos simplemente construir tecnología para las comunidades; deberíamos construirla con ellas."
 > — William Lodge, fundador de Williams Compass (traducción del inglés)
 
-Williams Community Compass siempre está en desarrollo. Ahora se desarrollan las apps para Google Play y la App Store, y ayuda y orientación las 24 horas, los 7 días, por mensaje de texto y por teléfono. Aún no están disponibles: en una emergencia llama al 911 y, para apoyo en crisis, llama o envía un texto al 988. Mientras tanto, la app funciona en cualquier navegador del teléfono en williamscompass.com, sin descargar nada. La cobertura fuera de Colorado es una meta a largo plazo, no una función actual. Williams Compass aún no tiene la exención federal 501(c)(3); las contribuciones pueden no ser deducibles de impuestos.
+Williams Community Compass siempre está en desarrollo. Ahora se desarrollan las apps para Google Play y la App Store; ya se puede [descargar una versión de prueba temprana de la app para Android (APK)](https://williamscompass.com/download/williams-community-compass-1.0.0.apk), aún no probada en muchos teléfonos. También se desarrolla ayuda y orientación las 24 horas, los 7 días, por mensaje de texto y por teléfono. Aún no están disponibles: en una emergencia llama al 911 y, para apoyo en crisis, llama o envía un texto al 988. Mientras tanto, la app funciona en cualquier navegador del teléfono en williamscompass.com, sin descargar nada. La cobertura fuera de Colorado es una meta a largo plazo, no una función actual. Williams Compass aún no tiene la exención federal 501(c)(3); las contribuciones pueden no ser deducibles de impuestos.
 
 Contacto de prensa: hello@williamscompass.com
 
