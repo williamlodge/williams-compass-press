@@ -11,13 +11,14 @@ Media contact: Williams Compass · hello@williamscompass.com · williamscompass.
 
 **DENVER, Colo., December 10, 2026.** Williams Compass, a Colorado nonprofit corporation, today announced a new stage for **Williams Community Compass**, its free, bilingual guide to help and everyday community life at **williamscompass.com**. What started as a resource navigator is becoming open community resource infrastructure: a shared, sourced record of what help exists, who it serves and when its source was last checked, which the people who use it can help keep accurate.
 
-As of today, anyone can suggest a missing resource or a correction from inside the app, with no account. Four automated schedules re-check listings' sources. In Denver, the app now shows **75 recreation facilities** and **26 Denver Public Library branches** from the City's official data. Every listing still says "Listed", not "Verified", until a person confirms it with the provider.
+As of today, anyone can suggest a missing resource or a correction from inside the app, with no account. The app lists **972 Colorado services in 61 of 64 counties**, each with its source and the date it was read. Four automated schedules re-check listings' sources. In Denver, the app now shows **75 recreation facilities** and **26 Denver Public Library branches** from the City's official data. Every listing still says "Listed", not "Verified", until a person confirms it with the provider.
 
 > "The greatest experts on community resources are often the people who depend on them. We shouldn't simply build technology for communities — we should build it with them."
 > — William Lodge, Founder of Williams Compass
 
 ## Milestones, December 10, 2026
 
+- **972 published Colorado listings in 61 of 64 counties**. None has been verified by a person yet.
 - **75 Denver recreation facilities** in the app and on the map: 31 recreation centers, 32 pools and 12 splash pads, from the City of Denver's official map data.
 - **26 Denver Public Library branches.**
 - **Community contributions** open on category pages and listings, in eight kinds of suggestion: add a missing resource, suggest a correction, confirm information, report wrong hours, report a closure, report an accessibility barrier, submit an event or class, and suggest a better category.
@@ -154,7 +155,6 @@ To talk about funding or a partnership: hello@williamscompass.com or williamscom
 
 ## Press materials
 
-- Media kit (ZIP): fact sheet, this release, descriptions, logo and current screenshots, at williamscompass.com/about/media/williams-community-compass-media-kit.zip
 - Interactive tutorial, press kit and copyable descriptions: williamscompass.com/about/#press
 - Live demo: williamscompass.com. Ask "Where can I eat today?"
 
@@ -174,7 +174,7 @@ To talk about funding or a partnership: hello@williamscompass.com or williamscom
 
 De la experiencia vivida a una infraestructura digital abierta: una plataforma impulsada por la comunidad y asistida por IA, diseñada para que la información esencial sobre recursos sea libremente accesible para todos.
 
-**DENVER, Colorado, 10 de diciembre de 2026.** Williams Compass, una corporación sin fines de lucro de Colorado, anunció hoy una nueva etapa de **Williams Community Compass**, su guía gratuita y bilingüe de ayuda y vida comunitaria en **williamscompass.com**. Desde hoy, cualquier persona puede sugerir un recurso que falta o una corrección desde la app, sin cuenta, y una persona revisa cada sugerencia. Cuatro horarios automáticos vuelven a revisar las fuentes de los listados. En Denver, la app muestra **75 instalaciones recreativas** (31 centros recreativos, 32 piscinas y 12 fuentes de agua para jugar) y **26 sucursales de la Biblioteca Pública de Denver** con datos oficiales de la Ciudad. Todos los listados dicen "Listado", no "Verificado", hasta que una persona los confirma con el proveedor.
+**DENVER, Colorado, 10 de diciembre de 2026.** Williams Compass, una corporación sin fines de lucro de Colorado, anunció hoy una nueva etapa de **Williams Community Compass**, su guía gratuita y bilingüe de ayuda y vida comunitaria en **williamscompass.com**. Desde hoy, cualquier persona puede sugerir un recurso que falta o una corrección desde la app, sin cuenta, y una persona revisa cada sugerencia. La app incluye **972 servicios en 61 de los 64 condados de Colorado**, cada uno con su fuente y la fecha en que se leyó. Cuatro horarios automáticos vuelven a revisar las fuentes de los listados. En Denver, la app muestra **75 instalaciones recreativas** (31 centros recreativos, 32 piscinas y 12 fuentes de agua para jugar) y **26 sucursales de la Biblioteca Pública de Denver** con datos oficiales de la Ciudad. Todos los listados dicen "Listado", no "Verificado", hasta que una persona los confirma con el proveedor.
 
 > "Los mayores expertos en recursos comunitarios suelen ser las personas que dependen de ellos. No deberíamos simplemente construir tecnología para las comunidades; deberíamos construirla con ellas."
 > — William Lodge, fundador de Williams Compass (traducción del inglés)
