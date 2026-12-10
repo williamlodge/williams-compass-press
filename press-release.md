@@ -52,7 +52,7 @@ When you are on the street, finding help is its own full-time job. The informati
 
 - **Person verification.** The review tool and verification program are built, but no listing has been verified by a person yet. Reviews start with shelters, meals, crisis and domestic violence services.
 - **Volunteers and provider confirmations.** Built and being tested: trained volunteers will review the listings assigned to them, and providers will confirm their own hours, services, eligibility, locations and contact details. Every action is recorded; a provider's change reaches the listing only after staff check it, and it is shown as "confirmed by the provider", not as verified by Williams Compass.
-- **Open datasets.** The data format, validator and export tools are public on GitHub as the Williams Compass Open Resource Network. Written rules cover sources, licences and privacy, and the format is ready for any US state; only Colorado has data. The first data release waits on a data-licence decision.
+- **Open datasets.** Open data, schemas, the validator and API documentation are public on GitHub as Williams Compass Open Data. Written rules cover sources, licences and privacy, and the format is ready for any US state; only Colorado has data. The first release (December 10, 2026) has 382 public places from Boulder and Denver open data; the community resource listings wait on a data-licence decision.
 - **Documented open API and GitHub contributions.** An OpenAPI description and contribution forms are drafted in the same repository.
 - **Events calendar.** The app can show dated events, but no event source has been approved yet. A National Park Service events connection is built but switched off; city calendars need each city's written permission first.
 - **Beyond Denver and Colorado.** Maps and official facility data cover Denver, plus parks and playgrounds in Boulder; listings cover Colorado. Nationwide coverage is a long-term goal, not a current feature.
@@ -122,7 +122,7 @@ To talk about funding or a partnership: hello@williamscompass.com or williamscom
 - **November 30, 2026:** nine Rights & Safety guides reviewed against official sources.
 - **December 1, 2026:** Williams Community Compass launches at williamscompass.com.
 - **December 9, 2026:** the app moves to the new Williams Compass resource database and every sample listing is removed; Map tab with live RTD departures; Denver's official cold-weather shelter status; interactive tutorial at williamscompass.com/about/.
-- **December 10, 2026:** 75 Denver recreation facilities and 26 library branches from official City data; category pages built on structured data; community contributions open; four automated revalidation schedules start; the Open Resource Network data format is published on GitHub; Housing help limited to housing assistance; City of Boulder parks and playgrounds; a public data transparency page.
+- **December 10, 2026:** 75 Denver recreation facilities and 26 library branches from official City data; category pages built on structured data; community contributions open; four automated revalidation schedules start; Williams Compass Open Data is published on GitHub; Housing help limited to housing assistance; City of Boulder parks and playgrounds; a public data transparency page.
 
 ---
 
@@ -144,7 +144,7 @@ To talk about funding or a partnership: hello@williamscompass.com or williamscom
 | Revalidation | 4 automated schedules: daily, weekly, every two weeks, monthly |
 | Languages | English, Spanish |
 | Public API | `williamscompass.com/api/public/v1`: free, read-only, no key |
-| Open data | Williams Compass Open Resource Network on GitHub (format and tools; first data release pending a licence decision) |
+| Open data | Williams Compass Open Data on GitHub (382 public places released; resource listings pending a licence decision). Developer page: williamscompass.com/developers/ |
 | Tutorial | williamscompass.com/about/ |
 | Web | williamscompass.com |
 | Phone apps | Google Play and App Store apps in development; works in any phone browser today |
