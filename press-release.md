@@ -47,7 +47,7 @@ When you are on the street, finding help is its own full-time job. The informati
 - **Data transparency.** A public page with live counts, county coverage, sources, licences and known gaps.
 - **Rights & Safety.** Nine plain-language guides in English and Spanish, reviewed against official sources on November 30, 2026.
 - **Free and open access.** Free, no ads, no account, English and Spanish. A free, read-only public API at `williamscompass.com/api/public/v1` needs no key; its documentation is on the developer page, williamscompass.com/developers/.
-- **Open data.** Released December 10, 2026 on GitHub as Williams Compass Open Data: 382 public places (parks, playgrounds, pools, splash pads and dog parks) from Boulder and Denver open data, in GeoJSON, CSV and JSON, with schemas, a validator and contribution forms. The 972 community resource listings will follow once their data licence is set.
+- **Open data.** Released December 10, 2026 on GitHub as Williams Compass Open Data: all 972 Colorado resource listings under CC BY 4.0, and 382 public places (parks, playgrounds, pools, splash pads and dog parks) from Boulder and Denver open data, in GeoJSON, CSV and JSON, with schemas, a validator and contribution forms. Every record shows its source and how far it has been checked.
 
 ## In development, not available yet
 
@@ -143,7 +143,7 @@ To talk about funding or a partnership: hello@williamscompass.com or williamscom
 | Revalidation | 4 automated schedules: daily, weekly, every two weeks, monthly |
 | Languages | English, Spanish |
 | Public API | `williamscompass.com/api/public/v1`: free, read-only, no key |
-| Open data | Williams Compass Open Data on GitHub (382 public places released; resource listings pending a licence decision). Developer page: williamscompass.com/developers/ |
+| Open data | Williams Compass Open Data on GitHub: 972 resource listings (CC BY 4.0) and 382 public places. Developer page: williamscompass.com/developers/ |
 | Tutorial | williamscompass.com/about/ |
 | Web | williamscompass.com |
 | Phone apps | Google Play and App Store apps in development; works in any phone browser today |
