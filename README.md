@@ -4,6 +4,6 @@ The press release for **Williams Community Compass**, the free, bilingual Colora
 
 - **Read it:** https://williamscompass.com/press/
 - **Source text:** [`press-release.md`](press-release.md)
-- **Screens:** [`screens/`](screens), taken from the live app on December 1, 2026
+- **Screens:** [`screens/`](screens), taken from the live app on December 11, 2026
 
 Media contact: hello@williamscompass.com

@@ -44,6 +44,7 @@ When you are on the street, finding help is its own full-time job. The informati
 - **Structured classification.** Category pages use structured records, such as the kind of service or facility, never keyword matching. When there is no data, the app says "not in our data yet", never "none exist".
 - **Maps and outdoor recreation.** In Denver: a map with live RTD departures, recreation centers, pools, splash pads, libraries, and parks, trails, playgrounds and dog parks from the City's official map data, plus Denver's official cold-weather shelter status. In Boulder: city parks and playgrounds from the City of Boulder's open data.
 - **Housing help.** Housing assistance only: rent, eviction prevention, vouchers, utility and mortgage help.
+- **Map (December 11, 2026).** A full-screen map with quick filters and a list of the same places. It shows live Veo scooter and bike locations with their range and Veo's standard price, live RTD bus and train positions, rail lines, RTD service alerts and RTD's standard fares, each marked live, delayed or unavailable. Directions give walking, wheelchair, bike and driving routes with steps; wheelchair routes are marked as not verified for slope, sidewalk width or curb ramps. Timed bus and train trips are not available yet: the map lists RTD routes with a stop near both places and links to RTD's trip planner. Location is used only when you tap the location button, and the exact position stays on the phone.
 - **Who it serves.** An optional "Who is it for?" filter and badges for groups such as women, youth, families, veterans and LGBTQ+, in English and Spanish. Badges use icons and text, not colour alone, and the filter is never stored or tracked. Listings with no clear statement show "not listed", never "open to everyone"; 245 of 972 are in that state and are being researched (December 10, 2026).
 - **Data transparency.** A public page with live counts, county coverage, sources, licences and known gaps.
 - **Rights & Safety.** Nine plain-language guides in English and Spanish, reviewed against official sources on November 30, 2026.
@@ -123,6 +124,7 @@ To talk about funding or a partnership: hello@williamscompass.com or williamscom
 - **December 1, 2026:** Williams Community Compass launches at williamscompass.com.
 - **December 9, 2026:** the app moves to the new Williams Compass resource database and every sample listing is removed; Map tab with live RTD departures; Denver's official cold-weather shelter status; interactive tutorial at williamscompass.com/about/.
 - **December 10, 2026:** 75 Denver recreation facilities and 26 library branches from official City data; category pages built on structured data; community contributions open; four automated revalidation schedules start; Williams Compass Open Data is published on GitHub; Housing help limited to housing assistance; City of Boulder parks and playgrounds; a public data transparency page.
+- **December 11, 2026:** Map Mode: a full-screen map with live Veo and RTD vehicles, rail lines, RTD alerts and fares, and walking, wheelchair, bike and driving directions; new bottom bar (Home, Explore, Map, Saved, Kayla).
 
 ---
 
@@ -139,6 +141,7 @@ To talk about funding or a partnership: hello@williamscompass.com or williamscom
 | Denver places | 75 recreation facilities (31 recreation centers, 32 pools, 12 splash pads); 26 library branches (December 10, 2026) |
 | Boulder places | 79 city parks and 64 playgrounds, City of Boulder open data, CC0 (December 10, 2026) |
 | Housing help | 34 housing-assistance listings (December 10, 2026) |
+| Map | Denver: filters and list; live Veo and RTD vehicles, rail lines, alerts and fares; walking, wheelchair, bike and driving directions (December 11, 2026). Timed transit trips not available yet |
 | Transparency | williamscompass.com/about/data/ |
 | Contributions | 8 kinds of suggestion, reviewed by a person; no account |
 | Revalidation | 4 automated schedules: daily, weekly, every two weeks, monthly |
@@ -180,6 +183,8 @@ De la experiencia vivida a una infraestructura digital abierta: una plataforma i
 **DENVER, Colorado, 10 de diciembre de 2026.** Williams Compass, una corporación sin fines de lucro de Colorado, anunció hoy una nueva etapa de **Williams Community Compass**, su guía gratuita y bilingüe de ayuda y vida comunitaria en **williamscompass.com**. Desde hoy, cualquier persona puede sugerir un recurso que falta o una corrección desde la app, sin cuenta, y una persona revisa cada sugerencia. La app incluye **972 servicios en 61 de los 64 condados de Colorado**, cada uno con su fuente y la fecha en que se leyó. Cuatro horarios automáticos vuelven a revisar las fuentes de los listados. En Denver, la app muestra **75 instalaciones recreativas** (31 centros recreativos, 32 piscinas y 12 fuentes de agua para jugar) y **26 sucursales de la Biblioteca Pública de Denver** con datos oficiales de la Ciudad. Todos los listados dicen "Listado", no "Verificado", hasta que una persona los confirma con el proveedor.
 
 Desde el 10 de diciembre, un filtro opcional «¿Para quién es?» e insignias con icono y texto muestran a quién atiende cada servicio (mujeres, jóvenes, familias, veteranos, LGBTQ+ y más); el filtro no se guarda ni se rastrea, y cuando un servicio no lo indica se muestra «no indicado», nunca «abierto a todos».
+
+Desde el 11 de diciembre, el mapa ocupa toda la pantalla: muestra en vivo los scooters y bicicletas Veo y los autobuses y trenes de RTD, las líneas de tren y los avisos y tarifas de RTD, y da indicaciones a pie, en silla de ruedas, en bicicleta y en auto. Las rutas en silla de ruedas se marcan como no verificadas, y los viajes en transporte público con horario aún no están disponibles.
 
 > "Los mayores expertos en recursos comunitarios suelen ser las personas que dependen de ellos. No deberíamos simplemente construir tecnología para las comunidades; deberíamos construirla con ellas."
 > — William Lodge, fundador de Williams Compass (traducción del inglés)
